@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Insta Downloader</title>
+  <meta name="description" content="Learn about Insta Downloader and our online Instagram content preview tools.">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f7fb;
+      color: #222;
+      margin: 0;
+      line-height: 1.7;
+    }
+    main {
+      max-width: 750px;
+      margin: 40px auto;
+      padding: 25px;
+      background: white;
+      border-radius: 12px;
+    }
+    a { color: #6246e5; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>About Insta Downloader</h1>
+    <p>Welcome to Insta Downloader!</p>
+    <p>Our website provides simple online tools to help users preview publicly available Instagram content and access authorized media downloads.</p>
+    <h2>Our Mission</h2>
+    <p>Our mission is to make online media tools simple, useful and easy to understand for everyone.</p>
+    <h2>Important Information</h2>
+    <p>We are an independent website and are not affiliated with, endorsed by, or sponsored by Instagram or Meta.</p>
+    <p>Users must respect copyright, privacy and the rights of content owners. Only download content you own or have permission to download.</p>
+    <h2>Contact Us</h2>
+    <p>For questions or support, please visit our Contact Us page.</p>
+    <p><a href="index.html">Back to Home</a></p>
+  </main>
+</body>
+</html>
