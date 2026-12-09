@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - Insta Downloader</title>
+  <meta name="description" content="Read the privacy policy of Insta Downloader to understand how we handle visitor information.">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f7fb;
+      color: #222;
+      margin: 0;
+      line-height: 1.7;
+    }
+    main {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 25px;
+      background: white;
+      border-radius: 12px;
+    }
+    a { color: #6246e5; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <p><strong>Last Updated:</strong> December 9, 2026</p>
+
+  <p>Welcome to Insta Downloader. Your privacy is important to us. This Privacy Policy explains what information may be collected when you visit our website and how it may be used.</p>
+
+  <h2>1. Information We Collect</h2>
+  <p>We may collect basic technical information such as browser type, device information, IP address, pages visited and approximate usage data through hosting, security and analytics services.</p>
+  <p>If you contact us by email, we may receive your email address and the information you choose to provide.</p>
+
+  <h2>2. Instagram Links</h2>
+  <p>When you submit an Instagram URL, it may be processed to provide available preview or authorized media features. Do not submit private information or links to content you are not authorized to use.</p>
+
+  <h2>3. Cookies</h2>
+  <p>Our website or third-party services may use cookies or similar technologies to improve functionality, measure traffic and remember preferences. You can manage cookies through your browser settings.</p>
+
+  <h2>4. Google AdSense and Advertising</h2>
+  <p>We may use Google AdSense or other advertising services in the future. These services may use cookies or similar technologies to show and measure advertisements.</p>
+  <p>Google's advertising practices are explained at:
+    <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising Policies</a>.
+  </p>
+
+  <h2>5. Third-Party Services</h2>
+  <p>Our website may link to or use third-party services. Their privacy practices are governed by their own policies. We are not responsible for their independent practices.</p>
+
+  <h2>6. Data Security</h2>
+  <p>We take reasonable steps to protect information, but no internet transmission or storage system can be guaranteed completely secure.</p>
+
+  <h2>7. Children's Privacy</h2>
+  <p>Our website is not intended to knowingly collect personal information from children under 13.</p>
+
+  <h2>8. Your Choices</h2>
+  <p>You may contact us to ask questions about information you have submitted. You can also control cookies through your browser settings.</p>
+
+  <h2>9. Changes to This Policy</h2>
+  <p>We may update this Privacy Policy when our services or legal requirements change. Updates will be published on this page.</p>
+
+  <h2>10. Contact Us</h2>
+  <p>For privacy questions, contact us at your real support email address, as listed on our Contact Us page.</p>
+  <p><a href="contact.html">Contact Us</a></p>
+  <p><a href="index.html">Back to Home</a></p>
+</main>
+</body>
+</html>
