@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms and Conditions - Insta Downloader</title>
+  <meta name="description" content="Read the terms and conditions for using the Insta Downloader website.">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f7fb;
+      color: #222;
+      margin: 0;
+      line-height: 1.7;
+    }
+    main {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 25px;
+      background: white;
+      border-radius: 12px;
+    }
+    a { color: #6246e5; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Terms and Conditions</h1>
+  <p><strong>Last Updated:</strong> December 9, 2026</p>
+
+  <p>Welcome to Insta Downloader. By accessing or using this website, you agree to these Terms and Conditions. If you do not agree, please stop using the website.</p>
+
+  <h2>1. Use of Our Website</h2>
+  <p>You may use our website only for lawful purposes and in accordance with these terms. You agree not to misuse, disrupt or attempt to damage our services.</p>
+
+  <h2>2. Copyright and Ownership</h2>
+  <p>Videos, images, music and other content on Instagram may belong to their respective creators or copyright owners. Using our website does not give you ownership or any rights to that content.</p>
+  <p>You must own the content or obtain the necessary permission before downloading, copying, sharing or reusing it.</p>
+
+  <h2>3. Authorized Downloads</h2>
+  <p>Download features may be limited to content you own or are authorized to download. You must respect copyright, privacy and the rights of content creators.</p>
+  <p>Our website does not authorize bypassing private-account settings, access controls, technical protections or platform restrictions.</p>
+
+  <h2>4. Instagram and Third-Party Services</h2>
+  <p>Insta Downloader is an independent service. We are not affiliated with, endorsed by, sponsored by or officially connected to Instagram or Meta.</p>
+  <p>Third-party services and links are subject to their own terms and policies.</p>
+
+  <h2>5. Prohibited Activities</h2>
+  <ul>
+    <li>Downloading or distributing content without permission.</li>
+    <li>Violating copyright or privacy rights.</li>
+    <li>Attempting to access private or restricted content.</li>
+    <li>Using the website for illegal or harmful activities.</li>
+    <li>Disrupting or attempting to compromise website security.</li>
+  </ul>
+
+  <h2>6. Availability and Accuracy</h2>
+  <p>We aim to keep our website available, but we do not guarantee uninterrupted service, error-free operation or compatibility with every Instagram link.</p>
+  <p>Features may change, become unavailable or be discontinued at any time.</p>
+
+  <h2>7. Disclaimer</h2>
+  <p>The website is provided on an "as is" and "as available" basis, without warranties to the extent permitted by applicable law.</p>
+
+  <h2>8. Limitation of Liability</h2>
+  <p>To the extent permitted by applicable law, Insta Downloader is not liable for losses arising from misuse of the website, unauthorized use of third-party content or temporary service interruptions.</p>
+
+  <h2>9. Changes to These Terms</h2>
+  <p>We may update these Terms and Conditions from time to time. Changes will be published on this page.</p>
+
+  <h2>10. Contact Us</h2>
+  <p>If you have questions about these terms, please contact us through our Contact Us page.</p>
+  <p><a href="contact.html">Contact Us</a></p>
+  <p><a href="privacy-policy.html">Privacy Policy</a></p>
+  <p><a href="index.html">Back to Home</a></p>
+</main>
+</body>
+</html>
