@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Insta Downloader</title>
+  <meta name="description" content="Contact the Insta Downloader team for support, questions, or feedback.">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f7fb;
+      color: #222;
+      margin: 0;
+      line-height: 1.7;
+    }
+    main {
+      max-width: 750px;
+      margin: 40px auto;
+      padding: 25px;
+      background: white;
+      border-radius: 12px;
+    }
+    a { color: #6246e5; }
+    .contact {
+      background: #f1efff;
+      padding: 15px;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Contact Us</h1>
+
+    <p>Thank you for visiting Insta Downloader!</p>
+
+    <p>If you have questions, suggestions, feedback, or need help using our website, please contact our team.</p>
+
+    <h2>How Can We Help?</h2>
+    <ul>
+      <li>Website problems or technical issues</li>
+      <li>Suggestions and feedback</li>
+      <li>Privacy-related questions</li>
+      <li>Copyright or content removal requests</li>
+    </ul>
+
+    <h2>Email Support</h2>
+    <div class="contact">
+      <p>Please email us at:</p>
+      <p><strong>YOUR-EMAIL@example.com</strong></p>
+      <p>Replace this placeholder with your real support email address before publishing.</p>
+    </div>
+
+    <h2>Response Time</h2>
+    <p>We aim to respond to genuine inquiries as soon as possible.</p>
+
+    <p><strong>Note:</strong> Insta Downloader is an independent website and is not affiliated with Instagram or Meta.</p>
+
+    <p><a href="index.html">Back to Home</a></p>
+  </main>
+</body>
+</html>
